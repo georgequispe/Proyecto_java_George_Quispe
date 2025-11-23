@@ -1,0 +1,24 @@
+# 1. Ignorar la carpeta de compilación de Maven (target)
+target/
+*.class
+
+# 2. Ignorar la carpeta de configuración de Visual Studio Code
+.vscode/
+
+# 3. Ignorar los scripts de wrapper de Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# 4. Ignorar archivos de Java y Maven compilados/generados
+*.jar
+*.war
+*.log
+/lib/
+/dist/
+
+# 5. Ignorar archivos de IDE (si usas otro IDE además de VS Code)
+.idea/
+.settings/
+.classpath
+.project
